@@ -38,7 +38,7 @@ class _RainForecastScreenState extends State<RainForecastScreen> {
 
   Future<void> _loadRainData() async {
     String url =
-        "https://rpcache-aa.meteofrance.com/internet2018client/2.0/nowcast/rain?lat=$latitude&lon=$longitude&token=__Wj7dVSTjV9YGu1guveLyDq0g7S7TfTjaHBTPTpO0kj8__";
+        "https://rwg.meteofrance.com/internet2018client/2.0/nowcast/rain?lat=$latitude&lon=$longitude&token=__Wj7dVSTjV9YGu1guveLyDq0g7S7TfTjaHBTPTpO0kj8__";
 
     try {
       setState(() {
