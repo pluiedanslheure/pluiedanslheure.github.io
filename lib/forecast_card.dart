@@ -37,7 +37,7 @@ class ForecastCard extends StatelessWidget {
           size: 24,
         ),
         title: Text(
-          "${(time.hour + 1).toString().padLeft(2, '0')}:"
+          "${(time.hour + 2).toString().padLeft(2, '0')}:"
           "${time.minute.toString().padLeft(2, '0')}",
           style: const TextStyle(fontWeight: FontWeight.bold),
         ),
