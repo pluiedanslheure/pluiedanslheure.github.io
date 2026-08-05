@@ -27,6 +27,8 @@ class ForecastCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    var hour = time.hour + 2; // fix timezone
+    if (hour >= 24) hour -= 24; // fix 24th & 25th hours
     return Card(
       margin: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
       color: getIntensityColor(intensity),
@@ -37,7 +39,7 @@ class ForecastCard extends StatelessWidget {
           size: 24,
         ),
         title: Text(
-          "${(time.hour + 2).toString().padLeft(2, '0')}:"
+          "${hour.toString().padLeft(2, '0')}:"
           "${time.minute.toString().padLeft(2, '0')}",
           style: const TextStyle(fontWeight: FontWeight.bold),
         ),
